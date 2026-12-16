@@ -50,3 +50,11 @@ ul li a:hover {
   background-color: rebeccapurple;
   color: lavenderblush;
 }
+
+button {
+	background-color: purple;
+	color: lavernerblush;
+	padding: 15px;
+	text-align: center;
+	font-size: 30px;
+}
