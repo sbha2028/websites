@@ -58,3 +58,12 @@ button {
 	text-align: center;
 	font-size: 30px;
 }
+
+div.gallery {
+	display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+div.gallery-item {
+  margin: 5px;
+}
